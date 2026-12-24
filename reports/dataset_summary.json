@@ -1,0 +1,56 @@
+{
+  "train_rows": 2400,
+  "test_rows": 600,
+  "cuisine_count": 5,
+  "cuisines": [
+    {
+      "code": "italian",
+      "name": "Italian",
+      "train_rows": 485,
+      "test_rows": 115,
+      "share_train": 0.2021
+    },
+    {
+      "code": "mexican",
+      "name": "Mexican",
+      "train_rows": 482,
+      "test_rows": 119,
+      "share_train": 0.2008
+    },
+    {
+      "code": "indian",
+      "name": "Indian",
+      "train_rows": 479,
+      "test_rows": 118,
+      "share_train": 0.1996
+    },
+    {
+      "code": "japanese",
+      "name": "Japanese",
+      "train_rows": 475,
+      "test_rows": 125,
+      "share_train": 0.1979
+    },
+    {
+      "code": "french",
+      "name": "French",
+      "train_rows": 479,
+      "test_rows": 123,
+      "share_train": 0.1996
+    }
+  ],
+  "stat_features": [
+    "word_count",
+    "sentence_count",
+    "ingredient_count",
+    "spice_count",
+    "technique_count",
+    "garnish_count"
+  ],
+  "mean_word_count_train": 56.2,
+  "mean_sentence_count_train": 3.8,
+  "ingredient_rate_train": 0.9942,
+  "spice_rate_train": 0.7662,
+  "technique_rate_train": 0.97,
+  "garnish_rate_train": 0.8475
+}
