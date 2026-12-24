@@ -1,0 +1,37 @@
+[
+  {
+    "feature": "text",
+    "group": "content",
+    "importance": 0.7566
+  },
+  {
+    "feature": "word_count",
+    "group": "method",
+    "importance": 0.0008
+  },
+  {
+    "feature": "sentence_count",
+    "group": "method",
+    "importance": 0.0
+  },
+  {
+    "feature": "ingredient_count",
+    "group": "ingredients",
+    "importance": 0.0
+  },
+  {
+    "feature": "spice_count",
+    "group": "ingredients",
+    "importance": 0.0
+  },
+  {
+    "feature": "technique_count",
+    "group": "method",
+    "importance": 0.0
+  },
+  {
+    "feature": "garnish_count",
+    "group": "ingredients",
+    "importance": 0.0
+  }
+]

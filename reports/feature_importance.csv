@@ -1,0 +1,8 @@
+feature,group,importance
+text,content,0.7566
+word_count,method,0.0008
+sentence_count,method,0.0
+ingredient_count,ingredients,0.0
+spice_count,ingredients,0.0
+technique_count,method,0.0
+garnish_count,ingredients,0.0
