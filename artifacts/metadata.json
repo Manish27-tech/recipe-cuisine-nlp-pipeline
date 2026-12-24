@@ -1,0 +1,307 @@
+{
+  "project": "recipe-cuisine-nlp-pipeline",
+  "task": "five-cuisine synthetic recipe classification",
+  "cuisines": {
+    "italian": "Italian",
+    "mexican": "Mexican",
+    "indian": "Indian",
+    "japanese": "Japanese",
+    "french": "French"
+  },
+  "best_model": "logistic_regression",
+  "trained_at": "2026-12-24T13:37:01.857881+00:00",
+  "cv_folds": 3,
+  "random_state": 42,
+  "dataset": {
+    "train_rows": 2400,
+    "test_rows": 600,
+    "cuisine_count": 5,
+    "cuisines": [
+      {
+        "code": "italian",
+        "name": "Italian",
+        "train_rows": 485,
+        "test_rows": 115,
+        "share_train": 0.2021
+      },
+      {
+        "code": "mexican",
+        "name": "Mexican",
+        "train_rows": 482,
+        "test_rows": 119,
+        "share_train": 0.2008
+      },
+      {
+        "code": "indian",
+        "name": "Indian",
+        "train_rows": 479,
+        "test_rows": 118,
+        "share_train": 0.1996
+      },
+      {
+        "code": "japanese",
+        "name": "Japanese",
+        "train_rows": 475,
+        "test_rows": 125,
+        "share_train": 0.1979
+      },
+      {
+        "code": "french",
+        "name": "French",
+        "train_rows": 479,
+        "test_rows": 123,
+        "share_train": 0.1996
+      }
+    ],
+    "stat_features": [
+      "word_count",
+      "sentence_count",
+      "ingredient_count",
+      "spice_count",
+      "technique_count",
+      "garnish_count"
+    ],
+    "mean_word_count_train": 56.2,
+    "mean_sentence_count_train": 3.8,
+    "ingredient_rate_train": 0.9942,
+    "spice_rate_train": 0.7662,
+    "technique_rate_train": 0.97,
+    "garnish_rate_train": 0.8475
+  },
+  "features": {
+    "text": {
+      "column": "text",
+      "word_tfidf": "1-2 grams, sublinear, max 6000"
+    },
+    "stats": {
+      "features": [
+        "word_count",
+        "sentence_count",
+        "ingredient_count",
+        "spice_count",
+        "technique_count",
+        "garnish_count"
+      ],
+      "impute": "median",
+      "scale": "standard"
+    },
+    "feature_count": 7
+  },
+  "cv_scores": {
+    "logistic_regression": {
+      "accuracy": 0.9696,
+      "balanced_accuracy": 0.9696,
+      "macro_f1": 0.9696,
+      "weighted_f1": 0.9696,
+      "roc_auc": 0.9806,
+      "log_loss": 0.2001,
+      "macro_f1_std": 0.0036,
+      "fit_seconds": 1.836
+    },
+    "linear_svm": {
+      "accuracy": 0.9696,
+      "balanced_accuracy": 0.9696,
+      "macro_f1": 0.9696,
+      "weighted_f1": 0.9696,
+      "roc_auc": 0.9806,
+      "log_loss": 0.1856,
+      "macro_f1_std": 0.0036,
+      "fit_seconds": 2.497
+    },
+    "sgd_log_loss": {
+      "accuracy": 0.9625,
+      "balanced_accuracy": 0.9625,
+      "macro_f1": 0.9625,
+      "weighted_f1": 0.9625,
+      "roc_auc": 0.9798,
+      "log_loss": 0.4444,
+      "macro_f1_std": 0.0091,
+      "fit_seconds": 1.171
+    },
+    "multinomial_nb": {
+      "accuracy": 0.9696,
+      "balanced_accuracy": 0.9696,
+      "macro_f1": 0.9696,
+      "weighted_f1": 0.9696,
+      "roc_auc": 0.9792,
+      "log_loss": 0.8011,
+      "macro_f1_std": 0.0036,
+      "fit_seconds": 0.777
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9633,
+    "balanced_accuracy": 0.9636,
+    "macro_f1": 0.9632,
+    "weighted_f1": 0.9634,
+    "roc_auc": 0.9816,
+    "log_loss": 0.2165,
+    "confusion_matrix": [
+      [
+        112,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        114,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        115,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        119,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0,
+        118
+      ]
+    ],
+    "labels": [
+      "italian",
+      "mexican",
+      "indian",
+      "japanese",
+      "french"
+    ],
+    "per_class": [
+      {
+        "code": "italian",
+        "name": "Italian",
+        "precision": 0.9333,
+        "recall": 0.9739,
+        "f1": 0.9532,
+        "support": 115
+      },
+      {
+        "code": "mexican",
+        "name": "Mexican",
+        "precision": 0.95,
+        "recall": 0.958,
+        "f1": 0.954,
+        "support": 119
+      },
+      {
+        "code": "indian",
+        "name": "Indian",
+        "precision": 0.9583,
+        "recall": 0.9746,
+        "f1": 0.9664,
+        "support": 118
+      },
+      {
+        "code": "japanese",
+        "name": "Japanese",
+        "precision": 0.9917,
+        "recall": 0.952,
+        "f1": 0.9714,
+        "support": 125
+      },
+      {
+        "code": "french",
+        "name": "French",
+        "precision": 0.9833,
+        "recall": 0.9593,
+        "f1": 0.9712,
+        "support": 123
+      }
+    ],
+    "top_confusions": [
+      {
+        "observed": "mexican",
+        "predicted": "italian",
+        "count": 5
+      },
+      {
+        "observed": "japanese",
+        "predicted": "italian",
+        "count": 3
+      },
+      {
+        "observed": "french",
+        "predicted": "indian",
+        "count": 3
+      },
+      {
+        "observed": "italian",
+        "predicted": "mexican",
+        "count": 2
+      },
+      {
+        "observed": "indian",
+        "predicted": "mexican",
+        "count": 2
+      }
+    ]
+  },
+  "group_importance": [
+    {
+      "group": "content",
+      "importance": 0.7566,
+      "share": 0.9989
+    },
+    {
+      "group": "method",
+      "importance": 0.0008,
+      "share": 0.0011
+    },
+    {
+      "group": "ingredients",
+      "importance": 0.0,
+      "share": 0.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "text",
+      "group": "content",
+      "importance": 0.7566
+    },
+    {
+      "feature": "word_count",
+      "group": "method",
+      "importance": 0.0008
+    },
+    {
+      "feature": "sentence_count",
+      "group": "method",
+      "importance": 0.0
+    },
+    {
+      "feature": "ingredient_count",
+      "group": "ingredients",
+      "importance": 0.0
+    },
+    {
+      "feature": "spice_count",
+      "group": "ingredients",
+      "importance": 0.0
+    },
+    {
+      "feature": "technique_count",
+      "group": "method",
+      "importance": 0.0
+    },
+    {
+      "feature": "garnish_count",
+      "group": "ingredients",
+      "importance": 0.0
+    }
+  ]
+}
