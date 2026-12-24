@@ -1,0 +1,17 @@
+[
+  {
+    "group": "content",
+    "importance": 0.7566,
+    "share": 0.9989
+  },
+  {
+    "group": "method",
+    "importance": 0.0008,
+    "share": 0.0011
+  },
+  {
+    "group": "ingredients",
+    "importance": 0.0,
+    "share": 0.0
+  }
+]
