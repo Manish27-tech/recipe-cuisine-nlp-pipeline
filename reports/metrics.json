@@ -1,0 +1,121 @@
+{
+  "accuracy": 0.9633,
+  "balanced_accuracy": 0.9636,
+  "macro_f1": 0.9632,
+  "weighted_f1": 0.9634,
+  "roc_auc": 0.9816,
+  "log_loss": 0.2165,
+  "confusion_matrix": [
+    [
+      112,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      5,
+      114,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      115,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      119,
+      2
+    ],
+    [
+      0,
+      2,
+      3,
+      0,
+      118
+    ]
+  ],
+  "labels": [
+    "italian",
+    "mexican",
+    "indian",
+    "japanese",
+    "french"
+  ],
+  "per_class": [
+    {
+      "code": "italian",
+      "name": "Italian",
+      "precision": 0.9333,
+      "recall": 0.9739,
+      "f1": 0.9532,
+      "support": 115
+    },
+    {
+      "code": "mexican",
+      "name": "Mexican",
+      "precision": 0.95,
+      "recall": 0.958,
+      "f1": 0.954,
+      "support": 119
+    },
+    {
+      "code": "indian",
+      "name": "Indian",
+      "precision": 0.9583,
+      "recall": 0.9746,
+      "f1": 0.9664,
+      "support": 118
+    },
+    {
+      "code": "japanese",
+      "name": "Japanese",
+      "precision": 0.9917,
+      "recall": 0.952,
+      "f1": 0.9714,
+      "support": 125
+    },
+    {
+      "code": "french",
+      "name": "French",
+      "precision": 0.9833,
+      "recall": 0.9593,
+      "f1": 0.9712,
+      "support": 123
+    }
+  ],
+  "top_confusions": [
+    {
+      "observed": "mexican",
+      "predicted": "italian",
+      "count": 5
+    },
+    {
+      "observed": "japanese",
+      "predicted": "italian",
+      "count": 3
+    },
+    {
+      "observed": "french",
+      "predicted": "indian",
+      "count": 3
+    },
+    {
+      "observed": "italian",
+      "predicted": "mexican",
+      "count": 2
+    },
+    {
+      "observed": "indian",
+      "predicted": "mexican",
+      "count": 2
+    }
+  ]
+}
